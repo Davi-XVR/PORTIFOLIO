@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Desenvolvedor de Sistemas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg-color: #0f0f0f;
+      --text-color: #f0f0f0;
+      --primary-color: #00ffc3;
+      --secondary-color: #1a1a1a;
+    }body.light-mode {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --primary-color: #0077ff;
+  --secondary-color: #f2f2f2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background-color: var(--secondary-color);
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: var(--text-color);
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--primary-color);
+}
+
+.toggle-mode {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease-out;
+}
+
+section.reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sobre h2, .habilidades h2, .contato h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.botao-cv {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: var(--primary-color);
+  color: #000;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.botao-cv:hover {
+  background-color: #00cfa5;
+}
+
+.skills {
+  display: flex;
+  gap: 30px;
+  font-size: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.skill-item {
+  background: var(--secondary-color);
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1 1 150px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,255,195,0.1);
+}
+
+.skill-item i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  display: block;
+  color: var(--primary-color);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+body.light-mode input, body.light-mode textarea {
+  background: #e0e0e0;
+  color: #000;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  background: var(--primary-color);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #00cfa5;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #777;
+}
+
+  </style>
+</head>
+<body>
+  <button class="toggle-mode" onclick="document.body.classList.toggle('light-mode')">Alternar tema</button>  <header>
+    <h1>Davi</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>  <section class="sobre" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou um desenvolvedor de sistemas comprometido com soluções inovadoras, eficientes e funcionais. Minha paixão está em transformar ideias em código limpo, moderno e de alto desempenho. Com experiência em desenvolvimento web e backend, procuro sempre unir lógica, criatividade e boas práticas para entregar valor real em cada projeto.</p>
+    <a href="#" class="botao-cv" download>Baixar Currículo</a>
+  </section>  <section class="habilidades" id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="skills">
+      <div class="skill-item"><i class="fab fa-java"></i>Java</div>
+      <div class="skill-item"><i class="fab fa-html5"></i>HTML</div>
+      <div class="skill-item"><i class="fab fa-css3-alt"></i>CSS</div>
+    </div>
+  </section>  <section class="contato" id="contato">
+    <h2>Contato</h2>
+    <form action="#" method="post">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar mensagem</button>
+    </form>
+  </section>  <footer>
+    <p>&copy; 2025 Seu Nome. Todos os direitos reservados.</p>
+  </footer>  <script>
+    const sections = document.querySelectorAll("section");
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) sec.classList.add("reveal");
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    window.addEventListener("load", revealOnScroll);
+  </script></body>
+</html>
